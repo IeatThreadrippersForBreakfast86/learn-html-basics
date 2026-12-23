@@ -36,12 +36,28 @@ Any static file server works. Opening `index.html` directly from disk also works
 
 ```text
 .
-├── index.html          # Page structure, hero, lesson shell, cheat sheet
-├── styles.css          # Visual design and responsive layout
-├── script.js           # Lesson content, live editor, checks, and progress
+├── index.html
+├── styles/
+│   ├── base.css          # Variables, reset, header, buttons
+│   ├── hero.css          # Hero and "big idea" sections
+│   ├── lesson.css        # Course layout and lesson card
+│   ├── playground.css    # Editor, preview, checks, and pager
+│   └── extras.css        # Cheat sheet, footer, responsive rules
+├── js/
+│   ├── lessons/          # One data file per lesson
+│   │   ├── skeleton.js
+│   │   ├── text.js
+│   │   ├── emphasis.js
+│   │   ├── media.js
+│   │   ├── structure.js
+│   │   └── capstone.js
+│   ├── engine-core.js    # State, storage, preview styling, helpers
+│   ├── engine-ui.js      # Lesson rail, progress, preview helpers
+│   ├── engine-render.js  # Lesson template and navigation
+│   └── engine-checks.js  # Checks, success panel, restart, boot
 ├── assets/
-│   ├── favicon.svg     # Site icon
-│   └── postcard.svg    # Mountain illustration used in the image lesson
+│   ├── favicon.svg       # Site icon
+│   └── postcard.svg      # Mountain illustration used in the image lesson
 └── README.md
 ```
 
