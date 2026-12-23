@@ -37,7 +37,7 @@
         </div>
         <div class="playground-grid">
           <div class="pane pane--editor">
-            <div class="pane-label">HTML <span>editor</span></div>
+            <div class="pane-label">HTML <span>editor · Esc to exit</span></div>
             <div class="editor-wrap">
               <div class="line-numbers" id="lineNumbers" aria-hidden="true"></div>
               <textarea id="codeEditor" wrap="off" spellcheck="false" autocomplete="off" autocapitalize="off" autocorrect="off" aria-label="HTML code editor for lesson ${index + 1}"></textarea>
@@ -108,7 +108,11 @@
       els.lineNumbers.scrollTop = els.editor.scrollTop;
     });
     els.editor.addEventListener('keydown', (event) => {
-      if (event.key === 'Tab') {
+      if (event.key === 'Escape') {
+        els.editor.blur();
+        return;
+      }
+      if (event.key === 'Tab' && !event.shiftKey && !event.altKey && !event.ctrlKey && !event.metaKey) {
         event.preventDefault();
         const start = els.editor.selectionStart;
         const end = els.editor.selectionEnd;
