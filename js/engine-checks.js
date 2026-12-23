@@ -65,6 +65,7 @@
     kicker.className = 'check-kicker';
     kicker.textContent = allPassed ? 'Lesson complete' : 'Almost there';
     const heading = document.createElement('h4');
+    heading.tabIndex = -1;
     if (allPassed) {
       heading.textContent = courseDone ? 'You finished all six lessons!' : 'Nice work — lesson complete!';
     } else {
@@ -133,6 +134,11 @@
 
     if (typeof panel.scrollIntoView === 'function') {
       panel.scrollIntoView({ behavior: prefersReducedMotion() ? 'auto' : 'smooth', block: 'nearest' });
+    }
+    try {
+      heading.focus({ preventScroll: true });
+    } catch (error) {
+      heading.focus();
     }
   }
 

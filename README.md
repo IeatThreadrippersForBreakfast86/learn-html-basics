@@ -8,7 +8,7 @@ A friendly, hands-on beginner course that teaches basic HTML in the browser. No 
 - **A live code editor** that updates the preview as you type.
 - **Instant checks** that tell you which goal you have met and mark lessons complete.
 - **Starter code and solutions** for every exercise.
-- **A printable-style cheat sheet** of the most useful tags.
+- **A quick-reference cheat sheet** of the most useful tags.
 - **Local progress saving** with `localStorage`, so your drafts survive a refresh.
 
 ## Lessons
@@ -30,7 +30,7 @@ python3 -m http.server 3000
 
 Then open `http://localhost:3000`.
 
-Any static file server works. Opening `index.html` directly from disk also works, but a local server gives the most reliable preview behavior.
+Any static file server works. Use a local server rather than opening `index.html` directly from disk, so the image preview always loads.
 
 ## Files
 
