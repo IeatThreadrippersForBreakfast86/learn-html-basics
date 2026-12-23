@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A free, hands-on beginner course that teaches you basic HTML by building a real page in your browser.">
+  <title>Hello, HTML — Learn basic HTML by building a page</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#course">Skip to the lessons</a>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#top" aria-label="Hello HTML, back to top">
+        <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+        <span>hello, <strong>html</strong></span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#big-idea">The big idea</a>
+        <a href="#course">Lessons</a>
+        <a href="#cheatsheet">Cheat sheet</a>
+        <div class="nav-progress" id="navProgress" role="progressbar" aria-label="Lessons completed" aria-valuemin="0" aria-valuemax="6" aria-valuenow="0">
+          <span class="nav-progress-text"><span id="navDone">0</span>/6 done</span>
+          <span class="progress-track" aria-hidden="true"><span class="progress-fill" id="navProgressFill"></span></span>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> A friendly intro for total beginners</p>
+          <h1>Learn HTML by <span class="highlight">building</span> your first page.</h1>
+          <p class="hero-lead">HTML is the skeleton of every website. In six short lessons, you will learn the basic building blocks and write real code right in your browser.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" id="heroCta" href="#course">Start Lesson 1 <span aria-hidden="true">→</span></a>
+            <a class="btn btn-ghost" href="#cheatsheet">Peek at the cheat sheet</a>
+          </div>
+          <ul class="hero-facts" aria-label="Course details">
+            <li><span aria-hidden="true">✦</span> No setup needed</li>
+            <li><span aria-hidden="true">✦</span> About 20 minutes</li>
+            <li><span aria-hidden="true">✦</span> Works on your device</li>
+          </ul>
+        </div>
+
+        <div class="hero-art" aria-hidden="true">
+          <div class="float-tag float-tag--one">&lt;h1&gt;</div>
+          <div class="float-tag float-tag--two">&lt;p&gt;</div>
+          <div class="float-tag float-tag--three">&lt;a&gt;</div>
+
+          <div class="browser-card">
+            <div class="browser-bar">
+              <span class="browser-dots"><i></i><i></i><i></i></span>
+              <span class="browser-url">hello.html</span>
+              <span class="browser-badge">LIVE</span>
+            </div>
+            <div class="browser-body">
+              <div class="mini-page">
+                <span class="mini-kicker">MY FIRST PAGE</span>
+                <h2>Hello, world!</h2>
+                <p>I built this with HTML. It is easier than it looks.</p>
+                <ul>
+                  <li><span class="mini-check">✓</span> Write headings</li>
+                  <li><span class="mini-check">✓</span> Add lists &amp; links</li>
+                  <li><span class="mini-check">✓</span> Build a real page</li>
+                </ul>
+              </div>
+              <div class="mini-code">
+                <span class="code-line"><span class="code-tag">&lt;h1&gt;</span>Hello, world!<span class="code-tag">&lt;/h1&gt;</span></span>
+                <span class="code-line"><span class="code-tag">&lt;p&gt;</span>I built this with HTML.<span class="code-tag">&lt;/p&gt;</span></span>
+                <span class="code-line"><span class="code-tag">&lt;ul&gt;</span></span>
+                <span class="code-line code-indent"><span class="code-tag">&lt;li&gt;</span>Write headings<span class="code-tag">&lt;/li&gt;</span></span>
+                <span class="code-line"><span class="code-tag">&lt;/ul&gt;</span></span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-sticker">
+            <span class="sticker-icon">&lt;/&gt;</span>
+            <span><strong>You can do this.</strong><small>One tag at a time.</small></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="idea-section" id="big-idea">
+      <div class="container">
+        <div class="section-heading idea-heading">
+          <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> The big idea</p>
+          <h2>HTML is labeled content.</h2>
+          <p class="section-lede">You take words, pictures, and links, then wrap them in <strong>tags</strong> so the browser knows what each thing is.</p>
+        </div>
+
+        <div class="anatomy-card">
+          <div class="anatomy-top">
+            <span class="anatomy-label">Read this line out loud</span>
+            <span class="anatomy-hint">The whole thing is called an <strong>element</strong>.</span>
+          </div>
+          <div class="anatomy-line" aria-label="A paragraph element: opening tag p, content Hello world, closing tag p">
+            <span class="anatomy-part anatomy-part--tag"><span class="part-name">opening tag</span>&lt;p&gt;</span>
+            <span class="anatomy-part anatomy-part--content"><span class="part-name">content</span>Hello, world!</span>
+            <span class="anatomy-part anatomy-part--tag"><span class="part-name">closing tag</span>&lt;/p&gt;</span>
+          </div>
+          <div class="anatomy-notes">
+            <div>
+              <span class="note-num">01</span>
+              <p><strong>Most tags come in pairs.</strong> The closing tag has a slash: <code>&lt;/p&gt;</code>.</p>
+            </div>
+            <div>
+              <span class="note-num">02</span>
+              <p><strong>Elements can nest.</strong> Put one element inside another, and close the inside one first.</p>
+            </div>
+            <div>
+              <span class="note-num">03</span>
+              <p><strong>Attributes add details</strong> inside the opening tag, like <code>href="https://..."</code>.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="course-section" id="course">
+      <div class="container">
+        <div class="section-heading course-heading">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> The course</p>
+            <h2>Six small steps to a real page.</h2>
+          </div>
+          <p class="section-lede">Read a little, then change the code. The preview updates as you type. Check your work to mark each lesson complete.</p>
+        </div>
+
+        <div class="course-layout">
+          <aside class="lesson-rail" aria-label="Lessons">
+            <div class="rail-top">
+              <span class="rail-title">Your path</span>
+              <span class="rail-time">~20 min</span>
+            </div>
+            <ol class="lesson-list" id="lessonList"></ol>
+            <div class="rail-card">
+              <span class="rail-card-icon" aria-hidden="true">☕</span>
+              <p><strong>Go at your own pace.</strong> Your progress and code are saved in your browser.</p>
+            </div>
+          </aside>
+
+          <div class="lesson-stage">
+            <article class="lesson-card" id="lessonCard">
+              <noscript>
+                <h3 class="lesson-title">Turn on JavaScript to use the lessons.</h3>
+                <p class="lesson-intro">This course uses JavaScript for the live editor. You can still read the HTML cheat sheet below.</p>
+              </noscript>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cheatsheet-section" id="cheatsheet">
+      <div class="container">
+        <div class="section-heading cheat-heading">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Keep this handy</p>
+            <h2>The beginner's HTML cheat sheet.</h2>
+          </div>
+          <p class="section-lede">Six things cover most of the HTML you will write on day one. Come back whenever you forget a tag.</p>
+        </div>
+
+        <div class="cheat-grid">
+          <article class="cheat-card">
+            <div class="cheat-top"><span class="cheat-num">01</span><h3>Page skeleton</h3></div>
+            <p>Every full page starts with this frame.</p>
+            <div class="cheat-code"><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+  &lt;head&gt;
+    &lt;title&gt;My page&lt;/title&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    ...
+  &lt;/body&gt;
+&lt;/html&gt;</code></pre></div>
+          </article>
+
+          <article class="cheat-card">
+            <div class="cheat-top"><span class="cheat-num">02</span><h3>Text &amp; emphasis</h3></div>
+            <p>Headings make an outline. Paragraphs hold ideas.</p>
+            <div class="cheat-code"><pre><code>&lt;h1&gt;Main title&lt;/h1&gt;
+&lt;h2&gt;Section title&lt;/h2&gt;
+&lt;p&gt;A paragraph of text.&lt;/p&gt;
+
+&lt;strong&gt;Important&lt;/strong&gt;
+&lt;em&gt;Stressed&lt;/em&gt;</code></pre></div>
+          </article>
+
+          <article class="cheat-card">
+            <div class="cheat-top"><span class="cheat-num">03</span><h3>Lists</h3></div>
+            <p><code>ul</code> gives bullets. <code>ol</code> gives numbers.</p>
+            <div class="cheat-code"><pre><code>&lt;ul&gt;
+  &lt;li&gt;A bullet point&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;ol&gt;
+  &lt;li&gt;First step&lt;/li&gt;
+&lt;/ol&gt;</code></pre></div>
+          </article>
+
+          <article class="cheat-card">
+            <div class="cheat-top"><span class="cheat-num">04</span><h3>Link</h3></div>
+            <p>The <code>href</code> attribute holds the destination.</p>
+            <div class="cheat-code"><pre><code>&lt;a href="https://example.com"&gt;
+  Visit Example
+&lt;/a&gt;</code></pre></div>
+          </article>
+
+          <article class="cheat-card">
+            <div class="cheat-top"><span class="cheat-num">05</span><h3>Image</h3></div>
+            <p><code>src</code> is the file. <code>alt</code> describes it.</p>
+            <div class="cheat-code"><pre><code>&lt;img
+  src="assets/postcard.svg"
+  alt="A sunny mountain lake"
+&gt;</code></pre></div>
+          </article>
+
+          <article class="cheat-card">
+            <div class="cheat-top"><span class="cheat-num">06</span><h3>Page regions</h3></div>
+            <p>Semantic tags name each part of the page.</p>
+            <div class="cheat-code"><pre><code>&lt;header&gt;...&lt;/header&gt;
+&lt;nav&gt;...&lt;/nav&gt;
+&lt;main&gt;
+  &lt;section&gt;...&lt;/section&gt;
+&lt;/main&gt;
+&lt;footer&gt;...&lt;/footer&gt;</code></pre></div>
+          </article>
+        </div>
+
+        <div class="cheat-tip">
+          <strong>Tip</strong>
+          <p>Tags are lowercase by habit, but HTML does not care about case. Close every element you open, and put quotes around attribute values.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand" href="#top" aria-label="Hello HTML, back to top">
+        <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+        <span>hello, <strong>html</strong></span>
+      </a>
+      <p class="footer-note">Learn the basics, then build something that is yours.</p>
+      <div class="footer-links">
+        <a href="#top">Back to top ↑</a>
+        <a href="https://github.com/IeatThreadrippersForBreakfast86/learn-html-basics" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
